@@ -12,7 +12,7 @@ const SORT_OPTIONS = [
   { key: 'name', label: 'Name' },
 ];
 
-const PAGE_SIZE = 120;
+const PAGE_SIZE = 30;
 
 function formatNumber(value, digits = 2, fallback = 'n/a') {
   return Number.isFinite(value) ? value.toFixed(digits) : fallback;
